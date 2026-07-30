@@ -187,29 +187,11 @@
 </br> 
 </br>
 
-<div align="center"> <h1> Documentation  </h1> </div>
-
-<div align="center"> En cours ... </div>
-
-</br> 
-</br> 
-</br>
-
 <div align="center"> <h1> Team & organisation  </h1> </div>
 
 <div align="center">
   
 </br> 
-
-### Jawad LAMHAOURKI
-
-### Ludivine THINET
-
-### Robin ZAFRANI
-
-### Baptiste SALAZAR
-
-</div>
 </br> 
 
 ### Méthodes et outils d'organisation:
@@ -220,7 +202,6 @@
 - Google Drive , Google Doc
 - Contrôle de versions: git
 - Bonnes pratiques communes GitHub dans le repo: fichier CONTRIBUTING.md
-
 
 </br> 
 <div align="center"> <h1> Demo  </h1> </div> 
