@@ -37,7 +37,7 @@
 
 </br> 
 
-#### 🌍  Interface web accessible de partout : grâce à un tableau de bord administrateur déployé dans le cloud, le superviseur peut consulter l’historique, gérer les utilisateurs et surveiller les accès depuis n’importe où.
+#### 🌍  Interface web accessible de partout : grâce à un tableau de bord administrateur déployé dans le cloud, le superviseur peut consulter l’historique des accès mais aussi des tentatives, gérer les utilisateurs et surveiller les accès depuis n’importe où.
 
 #### 👥  Gestion des utilisateurs : ajout de personnes, modification ou suppression des autorisations à l'accès depuis le dashboard de l'administrateur.
 
