@@ -1,6 +1,4 @@
-<div align="center">
-    <img src="https://res.cloudinary.com/it-akademy/image/upload/f_auto,q_auto,h_60/logo_2x_feoygs.png" alt="IT-Akademy logo" title="IT-Akademy"  height="60" />  
-</div>
+
 </br> 
 
 <div align="center">
