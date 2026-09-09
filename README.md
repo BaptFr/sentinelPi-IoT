@@ -63,7 +63,7 @@
 
 - Interface et Dashboard Admin consultables dans la vidéo de Démonstration en bas de page (ou accès fournis sur demande).
 
-- Code du Raspberry ajouté dans la **[branche "raspberry"](https://github.com/it-akademy-students/sentinelPi-it/tree/raspberry)** du repo.
+- Code du Raspberry ajouté dans la **[branche "raspberry"](https://github.com/BaptFr/sentinelPi-IoT/tree/raspberry)** du repo.
 
 </br>
 </br>
